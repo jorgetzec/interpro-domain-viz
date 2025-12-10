@@ -1,0 +1,17 @@
+# User specified
+old_versions/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
+
+# OS
+.DS_Store
+Thumbs.db
